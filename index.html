@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#"> Portfolio </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home"><i class="bi bi-house-door"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about"><i class="bi bi-person"></i> About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills"><i class="bi bi-laptop"></i> Skills </a></li>
+                    <li class="nav-item"><a class="nav-link" href="#progetti"><i class="bi bi-folder"></i> Progetti</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contatti"><i class="bi bi-envelope"></i> Contatti</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-text text-center">
+            <h1 class="display-3 fw-bold">
+                Manuela Centrone <br>
+                <span class="lead">| studentessa e sviluppatrice web in formazione</span>
+            </h1>
+        </div>
+    </section>
+
+    <section id="about" class="py-5">
+        <div class="container pb-5">
+            <h2 class="text-center mb-5 fw-semibold">About Me</h2>
+            <div class="row align-items-center">
+
+                <div class="col-md-4 text-center">
+                    <div class="foto-profilo">
+                        <img src="img/me.webp" alt="Foto di Manuela" class="rounded-circle img-fluid" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="col-md-8">
+                    <p class="text-muted fs-5">
+                        Sono Manuela Centrone, studentessa del Marconi Hack di Bari.
+                        Mi appassionano lo sviluppo web e la cybersicurity
+                    </p>
+
+                    <div class="about-right">
+                        <h5 class="fw-semibold">Informazioni personali</h5>
+                        <ul class="text-muted fs-5 list-unstyled">
+                            <li><i class="bi bi-cake"></i> Birthday: 30/01/2008</li>
+                            <li><i class="bi bi-geo-alt"></i> City: Bari</li>
+                            <li><i class="bi bi-person"></i> Age: 18</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="row g-4 mt-1">
+                <h3 class="fw-semibold">Le mie esperienze</h3>
+                <p class="text-muted fs-5">
+                    Alcuni progetti ed esperienze che hanno contribuito alla mia crescita personale e professionale:
+                </p>
+
+                <div class="col-md-4">
+                    <div class="card esperienza-card h-100 text-center">
+                        <div class="img-esperienza-box">
+                            <img src="img/ctf.webp" alt="Esperienza 1" class="rounded" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">CTF</h5>
+                            <p class="text-muted small m-0">Challenge di cybersecurity (web, crittografia)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card esperienza-card h-100 text-center">
+                        <div class="img-esperienza-box">
+                            <img src="img/hack.webp" alt="Esperienza 2" class="rounded" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Hack In Fest</h5>
+                            <p class="text-muted small m-0">Evento tech con workshop e attività pratiche</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card esperienza-card h-100 text-center">
+                        <div class="img-esperienza-box">
+                            <img src="img/cyber.webp" alt="Esperienza 3" class="rounded" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Cyber Trials</h5>
+                            <p class="text-muted small m-0">Superate le selezioni di cybersecurity.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="mb-4">
+                <h3 class="fw-semibold">Soft skills</h3>
+                <p class="text-muted">Oltre alle esperienze pratiche, il mio percorso si arricchisce grazie alle competenze personali che guidano ogni mia scelta.</p>
+
+                <div class="skills d-flex flex-wrap gap-3">
+                    <div class="soft-skill"><i class="bi bi-lightbulb"></i> Problem Solving</div>
+                    <div class="soft-skill"><i class="bi bi-people"></i> Team Work</div>
+                    <div class="soft-skill"><i class="bi bi-kanban"></i> Capacità organizzative</div>
+                    <div class="soft-skill"><i class="bi bi-clock"></i> Gestione del tempo</div>
+                    <div class="soft-skill"><i class="bi bi-chat-dots"></i> Comunicazione</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-semibold">Skills Tecniche</h2>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card h-100 text-center tech-card">
+                        <div class="card-body">
+                            <img src="img/html.webp" width="80" alt="HTML" loading="lazy">
+                            <h5 class="card-title mt-3">HTML</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 text-center tech-card">
+                        <div class="card-body">
+                            <img src="img/CSS.webp" width="80" alt="CSS logo" loading="lazy">
+                            <h5 class="card-title mt-3">CSS</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 text-center tech-card">
+                        <div class="card-body">
+                            <img src="img/js.webp" width="80" alt="JavaScript" loading="lazy">
+                            <h5 class="card-title mt-3">JavaScript</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 text-center tech-card">
+                        <div class="card-body">
+                            <img src="img/java.webp" width="80" alt="Java" loading="lazy">
+                            <h5 class="card-title mt-3">Java</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 text-center tech-card">
+                        <div class="card-body">
+                            <img src="img/python.webp" width="80" alt="Python" loading="lazy">
+                            <h5 class="card-title mt-3">Python</h5>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="progetti" class="py-5 ">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-semibold">Progetti</h2>
+            <p class="text-center text-muted mb-5">Alcuni dei miei lavori recenti</p>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm glow-card">
+                        <div class="img-container">
+                            <img src="img/vienna2.webp" class="card-img-top progetto-img img-fluid" alt="Anteprima Progetto Vienna" loading="lazy">
+                        </div>
+                        <div class="card-body d-flex flex-column text-center p-4">
+                            <h5 class="card-title fw-bold text-dark">Scoprendo Vienna</h5>
+                            <p class="text-muted mb-3">Esplora la storia, il Prater e le tradizioni della capitale austriaca.</p>
+                            <div class="mt-auto d-flex justify-content-center gap-2">
+                                <a href="https://manu-centrone.github.io/vienna/vienna/" target="_blank" class="btn-prog">Vedi Progetto</a>
+                                <a href="https://gist.github.com/CentroneManuela/c600c465f06a41ba1b5fdb6bdea33041" target="_blank" class="btn-prog">Visualizza Codice</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm glow-card">
+                        <div class="img-container">
+                            <img src="img/divario.webp" class="card-img-top progetto-img img-fluid" alt="Anteprima Progetto Divario Digitale" loading="lazy">
+                        </div>
+                        <div class="card-body d-flex flex-column text-center p-4">
+                            <h5 class="card-title fw-bold text-dark">Divario Digitale</h5>
+                            <p class="text-muted mb-3">Un'analisi approfondita sulle disuguaglianze nell'accesso alle tecnologie.</p>
+                            <div class="mt-auto d-flex justify-content-center gap-2">
+                                <a href="https://manu-centrone.github.io/divarioDig/divarioDig/" target="_blank" class="btn-prog">Vedi Progetto</a>
+                                <a href="https://gist.github.com/manu-centrone/a0d4132990de278de78a0ebc70abd725" target="_blank" class="btn-prog">Visualizza Codice</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm glow-card">
+                        <div class="img-container">
+                            <img src="img/praga.webp" class="card-img-top progetto-img img-fluid" alt="Anteprima Progetto Praga" loading="lazy">
+                        </div>
+                        <div class="card-body d-flex flex-column text-center p-4">
+                            <h5 class="card-title fw-bold text-dark">Scoprendo Praga</h5>
+                            <p class="text-muted mb-3">Scopri la storia, l'architettura e la cultura della capitale ceca.</p>
+                            <div class="mt-auto d-flex justify-content-center gap-2">
+                                <a href="https://manu-centrone.github.io/praga/praga/index.html" target="_blank" class="btn-prog">Vedi Progetto</a>
+                                <a href="https://gist.github.com/CentroneManuela/2c01f8495e47da6c00da392a96c3d60b" target="_blank" class="btn-prog">Visualizza Codice</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contatti" class="py-5">
+        <div class="container py-4">
+
+            <h2 class="text-center mb-5 fw-semibold">Contatti</h2>
+
+            <div class="row gx-5 justify-content-center align-items-start">
+
+                <div class="col-md-5 mb-5 mb-md-0">
+                    <ul class="list-unstyled">
+
+                        <li class="mb-4 contact-item">
+                            <i class="bi bi-github contact-icon"></i>
+                            <div>
+                                <strong>GitHub:</strong><br>
+                                <a href="https://github.com/manu-centrone" target="_blank">github.com/manu-centrone</a>
+                            </div>
+                        </li>
+
+                        <li class="mb-4 contact-item">
+                            <i class="bi bi-envelope contact-icon"></i>
+                            <div>
+                                <strong>Email:</strong><br>
+                                <a href="mailto:emanuela.centrone@marconibari.edu.it">emanuela.centrone@marconibari.edu.it</a>
+                            </div>
+                        </li>
+
+                        <li class="mb-4 contact-item">
+                            <i class="bi bi-telephone contact-icon"></i>
+                            <div>
+                                <strong>Telefono:</strong><br>
+                                <a href="tel:+393497362013">+39 349 736 2013</a>
+                            </div>
+                        </li>
+
+                        <li class="mb-4 contact-item">
+                            <i class="bi bi-instagram contact-icon"></i>
+                            <div>
+                                <strong>Instagram:</strong><br>
+                                <a href="https://www.instagram.com/_manuela.centrone_" target="_blank">@manuela.centrone</a>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-4 ">
+                        <h3 class="text-center mb-4">Scrivimi</h3>
+
+                        <form id="formContatto">
+                            <div class="mb-3">
+                                <input type="text" class="form-control custom-input form-contatto" placeholder="Nome" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control custom-input form-contatto" placeholder="Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control custom-input form-contatto" placeholder="Oggetto" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control custom-input form-contatto" placeholder="Messaggio" rows="4" required></textarea>
+                            </div>
+
+                            <div class="text-center">
+                                <button type="button" id="btnM" class="btn-mess">Invia Messaggio</button>
+                            </div>
+                        </form>
+
+                        <div id="mess" class="text-center mt-3"></div>
+                        <div id="riepilogo" class="mt-3 p-3 "></div>
+                    </div>
+                </div>
+
+            </div>
+    </section>
+
+    <footer class=" py-4 mt-5 text-center footer">
+        <div class="container">
+            <p>© 2026 - Creato da Manuela Centrone - Classe 4^IB</p>
+            <a href="#home" class="text-white">Torna su ↑</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
+
+
+<script>
+    const bottone = document.getElementById("btnM");
+    const form = document.getElementById("formContatto");
+    const messDiv = document.getElementById("mess");
+    const riepilogoDiv = document.getElementById("riepilogo");
+
+    function invio() {
+        if (!form.reportValidity()) {
+            messDiv.textContent = "Compila tutti i campi obbligatori correttamente!";
+            riepilogoDiv.style.display = "none";
+
+            return;
+        }
+
+        const campi = document.getElementsByClassName("form-contatto");
+        let testo = "<strong>Riepilogo:</strong><br>";
+
+        for (let i = 0; i < campi.length; i++) {
+            testo += campi[i].placeholder + ": " + campi[i].value + "<br>";
+        }
+
+        riepilogoDiv.innerHTML = testo;
+        riepilogoDiv.style.display = "block"; 
+        messDiv.textContent = "Messaggio inviato con successo!";
+
+        form.reset();
+    }
+
+    bottone.addEventListener("click", invio);
+</script>
